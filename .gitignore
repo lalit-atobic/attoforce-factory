@@ -1,0 +1,25 @@
+.secrets/
+.venv/
+node_modules/
+*.log
+*.out
+provision-exports.sh
+profile.json
+.DS_Store
+.env
+.env.*
+!.env.example
+workspace-dev*/
+tools/cargo/
+tools/rustup/
+cmp/aws-export/
+cmp/tokens.py
+*.pid
+probe/out/
+target/
+# separate clones with their own git history
+devtools/
+playground/
+rust-playground/
+NOTES.md
+probe/set_model.py
